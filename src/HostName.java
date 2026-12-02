@@ -2,7 +2,7 @@ import java.net.InetAddress;
 import java.net.UnknownHostException;
 import java.util.Scanner;
 
-public class HostNameExample {
+public class HostName {
 
     public static void main(String[] args) {
 
